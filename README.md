@@ -55,3 +55,5 @@ The Subscribe button is a demo action and shows a confirmation toast. Payment/ch
 ## Mobile-Friendly Update
 
 This version includes responsive layouts for phone users. The navigation turns into a hamburger menu on smaller screens, cards stack into one column, buttons become touch-friendly, and forms, subscription cards, filters, modals, and opportunity listings resize properly for students using mobile phones.
+
+PathFind final website.
